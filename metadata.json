@@ -1,0 +1,6 @@
+{
+  "name": "AgentCompass",
+  "description": "Interactive directory, INR pricing matrix, and workflow recommender for AI coding tools, browser builders, editors, and terminal agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
